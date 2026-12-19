@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Bùi Hoàng Việt, AI Engineer and Full-Stack Engineer" />
+<img src="assets/hero.svg" width="100%" alt="Bùi Hoàng Việt, AI Engineer and Full-Stack Engineer. I build LLM, RAG and agent systems, and I measure them. Open to work, based in Vietnam." />
 
 </div>
 
-## About
-
-<img src="assets/about.svg" width="100%" alt="I build LLM-powered systems that are grounded in real data, measured against evaluation sets, and designed to run in production. Role: AI and Full-Stack Engineer. Focus: RAG, agents, evals. Location: Vietnam. Status: open to work." />
+I'm **Bùi Hoàng Việt**, an AI Engineer and Full-Stack Engineer. I build LLM-powered systems that are grounded in real data, measured against evaluation sets, and designed to run in production. A demo proves an idea. A system earns trust.
 
 ## Selected work
 
@@ -17,15 +15,11 @@ More on [GitHub](https://github.com/thevietofficial-coder?tab=repositories): lab
 
 ## Stack
 
-<img src="assets/skills.svg" width="100%" alt="Stack. LLM and agents: LangChain, LangGraph, MCP, multi-agent, tool calling, agent memory. Retrieval: RAG, GraphRAG, Chroma, embeddings, production RAG. Fine-tuning: LoRA, QLoRA, DPO, ORPO, Qwen. Evaluation and production: evaluation, observability, guardrails, human-in-the-loop, cloud deployment. Languages and tools: Python, TypeScript, JavaScript, Jupyter, Ollama, Git." />
-
-## Architecture
-
-<img src="assets/pipeline.svg" width="100%" alt="Reference architecture: query, retrieval, context, LLM or agent, guardrails, answer with sources, with evaluation and observability across every stage." />
+<img src="assets/stack.svg" width="100%" alt="Stack: LangChain, LangGraph, MCP, multi-agent, tool calling, agent memory, guardrails, human-in-the-loop, RAG, GraphRAG, Chroma, embeddings, production RAG, evaluation, observability, cloud deployment, LoRA, QLoRA, DPO, ORPO, Qwen, Python, TypeScript, JavaScript, Jupyter, Ollama." />
 
 ## Principles
 
-<img src="assets/principles.svg" width="100%" alt="Principles: evidence over assertion; grounded by default; production is the test; understand the mechanism." />
+<img src="assets/principles.svg" width="100%" alt="Principles: evidence, grounded, production, mechanism." />
 
 ## Connect
 
