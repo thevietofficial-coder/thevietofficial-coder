@@ -251,10 +251,6 @@ I believe that the most valuable engineers are not defined by the number of tech
 
 <div align="center">
 
-<a href="mailto:thevietofficial@gmail.com"><img src="https://img.shields.io/badge/Email-thevietofficial%40gmail.com-101B32?style=flat-square&logo=gmail&logoColor=54D9FF" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/buihoangviet-ai/"><img src="https://img.shields.io/badge/LinkedIn-buihoangviet--ai-101B32?style=flat-square&logo=linkedin&logoColor=54D9FF" alt="LinkedIn" /></a>
-<a href="https://github.com/thevietofficial-coder"><img src="https://img.shields.io/badge/GitHub-thevietofficial--coder-101B32?style=flat-square&logo=github&logoColor=54D9FF" alt="GitHub" /></a>
-
 <br/>
 
 **Open to engineering discussions, AI projects, and meaningful collaborations.**
