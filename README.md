@@ -1,100 +1,264 @@
-<p align="center">
-  <img src="assets/github-profile-banner-animated.gif?v=2" alt="Animated banner: Bùi Hoàng Việt, AI Engineer building LLM, RAG, and Computer Vision applications" width="100%" />
-</p>
+<!-- BÙI HOÀNG VIỆT | AI & FULL-STACK ENGINEERING PORTFOLIO -->
 
-<p align="center">
-  <a href="https://github.com/thevietofficial-coder"><img src="https://img.shields.io/badge/GitHub-thevietofficial--coder-070910?style=flat-square&logo=github&logoColor=22D3EE" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/Open_to-Collaboration_%2F_Opportunities-070910?style=flat-square&logo=target&logoColor=22D3EE" alt="Open to AI, ML, and Generative AI collaboration" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="assets/now-status.gif?v=2" alt="Animated current focus: building LLM and RAG applications, learning AI agents and MLOps, exploring computer vision" width="560" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,50:101B32,100:071D2B&height=220&section=header&text=B%C3%99I%20HO%C3%80NG%20VI%E1%BB%86T&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=AI%20ENGINEER%20%7C%20FULL-STACK%20ENGINEER&descSize=16&descAlignY=62&descColor=54D9FF&animation=fadeIn" width="100%" alt="Bùi Hoàng Việt — AI Engineer | Full-Stack Engineer" />
 
-## About Me
+<br/>
 
-Hey, I'm **Bùi Hoàng Việt** — an AI Engineer passionate about turning ideas into intelligent, practical solutions.
+### ENGINEERING INTELLIGENCE INTO REAL-WORLD PRODUCTS
 
-I enjoy building AI-powered applications that combine machine learning, modern AI models, and software engineering to solve real-world problems. My interests include LLMs, Retrieval-Augmented Generation (RAG), AI Agents, and Computer Vision.
+*Building intelligent systems. Engineering scalable applications. Solving meaningful problems.*
 
-For me, engineering is more than making models work. It's about building reliable systems, solving meaningful problems, and delivering products that create real value.
+<br/>
 
-## What I Do
+</div>
 
-- **AI Engineering:** Build and integrate AI capabilities into practical applications.
-- **LLM & RAG:** Develop intelligent systems for knowledge retrieval and context-aware responses.
-- **AI Agents:** Explore tool calling, workflow automation, and autonomous task execution.
-- **Computer Vision:** Build solutions for image understanding, visual search, and image processing.
+---
 
-## Current Focus
+## `01` — ABOUT ME
 
-Continuously improving my engineering skills, exploring new AI technologies, and building projects that bridge the gap between research and real-world applications.
+```yaml
+name: Bùi Hoàng Việt
+role: AI Engineer & Full-Stack Engineer
+focus:
+  - Artificial Intelligence
+  - Large Language Models
+  - Retrieval-Augmented Generation
+  - AI Agent Systems
+  - Full-Stack Development
+  - Software Architecture
 
-*Build with purpose. Learn by doing. Engineer what matters.*
+philosophy: "Built, Not Born."
+```
 
-## Technical toolkit
+I'm **Bùi Hoàng Việt**, an AI Engineer and Full-Stack Engineer passionate about transforming ideas into intelligent, production-oriented software systems.
 
-<img src="assets/toolkit-cards/toolkit-ai-ml.gif?v=3" alt="AI and Machine Learning skills appearing one by one: Python, PyTorch, TensorFlow, Keras, scikit-learn, NumPy, Pandas, Matplotlib, OpenCV, YOLOv8, Hugging Face, Gymnasium, and Jupyter" width="100%" />
+My work focuses on combining modern AI technologies with solid software engineering principles to develop applications that are practical, reliable, and scalable.
 
-<img src="assets/toolkit-cards/toolkit-languages-web.gif?v=3" alt="Languages and web skills appearing one by one: C++, Java, JavaScript, Next.js, WordPress, and Streamlit" width="100%" />
+I explore the intersection of:
 
-<img src="assets/toolkit-cards/toolkit-tools-hardware.gif?v=3" alt="Tools, design and hardware skills appearing one by one: Git, GitHub, Photoshop, Canva, Raspberry Pi, Arduino, ROS2, and pytest" width="100%" />
+- **AI Engineering:** Designing and integrating intelligent capabilities into real-world applications.
+- **LLM Engineering:** Building applications powered by Large Language Models, prompt engineering, and context-aware generation.
+- **RAG Systems:** Connecting AI models with external knowledge sources to improve retrieval accuracy and response relevance.
+- **AI Agents:** Engineering autonomous workflows, tool-calling systems, and multi-step task execution.
+- **Full-Stack Engineering:** Developing end-to-end applications, from user interfaces to backend services and data infrastructure.
+- **System Engineering:** Designing, integrating, testing, and deploying reliable software systems.
 
-## Featured projects
+My engineering philosophy is simple:
 
-**[Autonomous Vehicle Perception System](https://github.com/thevietofficial-coder/autonomous-vehicle-lane-traffic-sign-recognition)**
-Lane-and-sign perception stack for a self-driving RC platform: YOLOv8/v11 traffic-sign detection and OpenCV lane tracking feed a PID controller that drives an Arduino over serial, all orchestrated with ROS2.
-`OpenCV` `YOLOv8` `ROS2` `Arduino` `PID Control`
+> Don't just build features. Build systems that solve problems.
 
-**[Plant Disease Detector](https://github.com/thevietofficial-coder/plant-disease-detector)**
-ResNet18 transfer-learning classifier across 38 plant leaf disease classes from the PlantVillage dataset, with Grad-CAM explainability so predictions can be visually verified, shipped as an interactive Streamlit app.
-`PyTorch` `ResNet18` `Grad-CAM` `Streamlit`
+---
 
-**[Reinforcement Learning Agent](https://github.com/thevietofficial-coder/reinforcement-learning-agent)**
-DQN agent for CartPole-v1 with the replay buffer, target network, and TD-target updates implemented from scratch instead of relying on a framework like Stable-Baselines3, backed by a pytest suite and a Streamlit demo.
-`Gymnasium` `Keras` `Streamlit` `pytest`
+## `02` — ENGINEERING DOMAINS
 
-## Certifications
+<div align="center">
 
-- **[Supervised Machine Learning: Regression and Classification](https://coursera.org/verify/QH9DLZVKTU0A)** — DeepLearning.AI & Stanford University (Andrew Ng), Oct 2024
-- **[Crash Course on Python](https://coursera.org/verify/L2JFNZ3S4ML7)** — Google, Mar 2024
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## GitHub activity
+### ◈ AI & MACHINE LEARNING
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thevietofficial-coder&show_icons=true&hide_border=true&count_private=true&bg_color=070910&title_color=22D3EE&text_color=E2E8F0&icon_color=22D3EE" alt="Bùi Hoàng Việt's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thevietofficial-coder&layout=compact&hide_border=true&bg_color=070910&title_color=22D3EE&text_color=E2E8F0" alt="Bùi Hoàng Việt's most used languages" height="165" />
-</p>
+Developing intelligent applications through machine learning, deep learning, and modern AI architectures.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thevietofficial-coder&hide_border=true&background=070910&stroke=22D3EE&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=94A3B8&dates=64748B" alt="Bùi Hoàng Việt's GitHub streak" width="100%" />
-</p>
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Model Integration
+- AI-powered Applications
 
-Explore my [public repositories](https://github.com/thevietofficial-coder?tab=repositories) and [recent public activity](https://github.com/thevietofficial-coder?tab=overview).
+</td>
+<td width="50%" valign="top">
 
-## Resume / CV
+### ◈ LLM & GENERATIVE AI
+
+Building applications around modern language models and knowledge-driven AI.
+
+- Large Language Models
+- Prompt Engineering
+- Retrieval-Augmented Generation
+- Embeddings & Vector Search
+- Context Engineering
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ AI AGENT ENGINEERING
+
+Designing AI systems capable of reasoning, using tools, and executing complex workflows.
+
+- AI Agent Architecture
+- Tool Calling
+- Workflow Automation
+- Multi-step Execution
+- Agent Orchestration
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ FULL-STACK ENGINEERING
+
+Building complete software products with an emphasis on maintainability and system integration.
+
+- Frontend Engineering
+- Backend Engineering
+- API Development
+- Database Design
+- Application Architecture
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## `03` — TECHNICAL TOOLKIT
+
+### AI & Machine Learning
+
+<p> <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" /> </p>
+
+<p> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/> <img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square"/> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/> <img src="https://img.shields.io/badge/Gymnasium-111827?style=flat-square"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> </p>
+
+### Languages & Web Engineering
+
+<p> <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" /> </p>
+
+### Development & Infrastructure
 
 <p>
-  <a href="resume/Bui-Hoang-Viet-CV.pdf"><img src="https://img.shields.io/badge/View_CV-Open-070910?style=for-the-badge&logo=readme&logoColor=22D3EE" alt="View Bùi Hoàng Việt's CV" /></a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,cloudflare" />
 </p>
 
-## Let's connect
+*Technology domains represent my engineering interests and working toolkit. Individual project implementations may use different stacks.*
 
-I'm open to internships, collaboration, and practical AI/ML/Generative AI projects.
+---
 
-<p>
-  <a href="mailto:thevietofficial@gmail.com"><img src="https://img.shields.io/badge/Email-thevietofficial%40gmail.com-070910?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email Bùi Hoàng Việt" /></a>
-  <a href="https://www.linkedin.com/in/buihoangviet-ai/"><img src="https://img.shields.io/badge/LinkedIn-buihoangviet--ai-070910?style=flat-square&logo=linkedin&logoColor=22D3EE" alt="LinkedIn Bùi Hoàng Việt" /></a>
-  <a href="https://github.com/thevietofficial-coder"><img src="https://img.shields.io/badge/GitHub-thevietofficial--coder-070910?style=flat-square&logo=github&logoColor=22D3EE" alt="GitHub thevietofficial-coder" /></a>
-</p>
+## `04` — ENGINEERING APPROACH
 
-<details>
-<summary>Also find me on</summary>
-<p>
-  <a href="https://www.instagram.com/ho_ngviet.04/"><img src="https://img.shields.io/badge/Instagram-%40ho__ngviet.04-070910?style=flat-square&logo=instagram&logoColor=8B5CF6" alt="Instagram Bùi Hoàng Việt" /></a>
-  <a href="https://www.tiktok.com/@thevietofficial"><img src="https://img.shields.io/badge/TikTok-%40thevietofficial-070910?style=flat-square&logo=tiktok&logoColor=22D3EE" alt="TikTok thevietofficial" /></a>
-  <a href="https://www.youtube.com/@englishwithvictor04"><img src="https://img.shields.io/badge/YouTube-%40englishwithvictor04-070910?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube englishwithvictor04" /></a>
-</p>
-</details>
+I approach software development as an end-to-end engineering process rather than isolated coding tasks.
 
-<p align="center"><sub>Turning AI ideas into real-world applications.</sub></p>
+```text
+             ENGINEERING WORKFLOW
+
+                    IDEA
+                      |
+                      v
+             SYSTEM ANALYSIS
+                      |
+                      v
+              ARCHITECTURE
+                      |
+                      v
+          DEVELOPMENT & INTEGRATION
+                      |
+                      v
+              TESTING & QA
+                      |
+                      v
+            DEPLOYMENT & CI/CD
+                      |
+                      v
+             MONITORING & ITERATION
+                      |
+                      v
+              REAL-WORLD IMPACT
+```
+
+**Core engineering principles:**
+
+- Architecture before implementation.
+- Clean, maintainable, and modular code.
+- Security and reliability by design.
+- Automated testing and continuous integration.
+- Performance optimization and scalability.
+- Continuous improvement through real-world feedback.
+
+---
+
+## `05` — SELECTED ENGINEERING WORK
+
+I focus on building practical products that connect AI capabilities with real operational needs.
+
+### AI-Powered Applications
+
+Intelligent applications integrating LLMs, knowledge retrieval, and automated workflows.
+
+### AI Agent Systems
+
+Agent-based systems designed to interact with tools, process information, and execute multi-step tasks.
+
+### Full-Stack Web Applications
+
+End-to-end software products combining frontend interfaces, backend logic, APIs, and infrastructure.
+
+### Computer Vision Solutions
+
+Exploring visual intelligence, image understanding, object detection, and image-processing applications.
+
+---
+
+## `06` — CURRENT FOCUS
+
+<div align="center">
+
+| DOMAIN          | RESEARCH & DEVELOPMENT                          |
+| :-------------- | :---------------------------------------------- |
+| AI Engineering  | Building practical AI-powered products          |
+| LLM Engineering | Advanced LLM application architectures          |
+| RAG             | Knowledge retrieval and context optimization    |
+| AI Agents       | Autonomous execution and workflow orchestration |
+| Full-Stack      | End-to-end application engineering              |
+| DevOps          | Deployment, automation, and system reliability  |
+
+</div>
+
+I'm continuously learning, experimenting, and engineering systems that bridge the gap between emerging AI technologies and practical applications.
+
+---
+
+## `07` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=thevietofficial-coder&show_icons=true&theme=transparent&hide_border=true&title_color=54D9FF&icon_color=54D9FF&text_color=C9D1D9&bg_color=00000000&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thevietofficial-coder&layout=compact&theme=transparent&hide_border=true&title_color=54D9FF&text_color=C9D1D9&bg_color=00000000" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=thevietofficial-coder&theme=transparent&hide_border=true&ring=54D9FF&fire=54D9FF&currStreakLabel=54D9FF&sideLabels=C9D1D9&dates=8B949E" />
+
+</div>
+
+---
+
+## `08` — BEYOND THE CODE
+
+Engineering is a continuous process of curiosity, experimentation, and problem-solving.
+
+I believe that the most valuable engineers are not defined by the number of technologies they know, but by their ability to understand complex problems and turn ideas into working solutions.
+
+**Build with purpose. Learn by doing. Engineer what matters.**
+
+---
+
+## `09` — CONNECT WITH ME
+
+<div align="center">
+
+<a href="mailto:thevietofficial@gmail.com"><img src="https://img.shields.io/badge/Email-thevietofficial%40gmail.com-101B32?style=flat-square&logo=gmail&logoColor=54D9FF" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/buihoangviet-ai/"><img src="https://img.shields.io/badge/LinkedIn-buihoangviet--ai-101B32?style=flat-square&logo=linkedin&logoColor=54D9FF" alt="LinkedIn" /></a>
+<a href="https://github.com/thevietofficial-coder"><img src="https://img.shields.io/badge/GitHub-thevietofficial--coder-101B32?style=flat-square&logo=github&logoColor=54D9FF" alt="GitHub" /></a>
+
+<br/>
+
+**Open to engineering discussions, AI projects, and meaningful collaborations.**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071D2B,50:101B32,100:080B16&height=90&section=footer&text=BUILD%20%7C%20LEARN%20%7C%20ENGINEER&fontSize=20&fontColor=54D9FF&animation=fadeIn" width="100%" alt="Build | Learn | Engineer" />
+
+</div>
